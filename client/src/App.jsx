@@ -14,6 +14,8 @@ import KeyConcepts from "./components/KeyConcepts";
 import QuizGenerator from "./components/QuizGenerator";
 import MessageCard from "./components/MessageCard";
 import KnowledgeCore from "./components/KnowledgeCore";
+import BinauralGenerator from ".components/newer/BinauralGenerator"
+
 
 // API & Database
 import { sendToAI } from "./api";
@@ -144,6 +146,10 @@ function App() {
       <Header appName={appName} />
 
       {/* Knowledge Core UI */}
+
+      <KnowledgeCore selectedFile={selectedFile} />
+
+      <BinauralGenerator />
 
     <KnowledgeCore selectedFile={selectedFile}/>
       {/* Upload Component */}
